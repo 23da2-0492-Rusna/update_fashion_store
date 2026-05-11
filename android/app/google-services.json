@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "615097302869",
+    "project_id": "storefashn-c93dd",
+    "storage_bucket": "storefashn-c93dd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:615097302869:android:d5e5758daf269d91f7b9dc",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCy-f2vKtBcBvGmeGHvIPIGqk6Hq6athOQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
